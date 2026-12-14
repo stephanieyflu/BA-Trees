@@ -1,5 +1,26 @@
-
 # Born-Again Tree Ensembles
+
+## MIE424 Research Project: Greedy and Beam-Search Extensions
+
+This project extends the Born-Again Tree Ensembles framework developed by Vidal and Schiffer (ICML 2020) as part of the University of Toronto's Optimization in Machine Learning course.
+
+Our work investigated greedy and beam-search heuristics as alternatives to exact dynamic programming for reconstructing decision tree ensembles. We evaluated computational runtime, reconstruction fidelity, tree complexity, and predictive generalization across seven datasets.
+
+### Project Contributions
+
+- Implementation of greedy and beam-search algorithms for Born-Again Tree construction.
+- Investigation of alternative heuristic configurations and beam widths.
+- Comparative evaluation of exact and heuristic optimization methods.
+- Development of automated experimental pipelines and performance analysis across seven datasets.
+- Investigation of the relationship between reconstruction fidelity, tree complexity, and out-of-sample predictive performance.
+
+The implementation builds on the original authors' codebase.
+
+**For implementation details, experimental procedures, and heuristic configurations, see the [Greedy and Beam-Search Extensions Documentation](./README_GREEDY_BEAM.md).**
+
+---
+
+## Original Project Documentation
 
 This repository contains the source code and data associated to the paper "Born Again Tree Ensembles", by Thibaut Vidal and Maximilian Schiffer, with the help of Toni Pacheco who contributed during the paper submission and revision period. This paper has been presented at the 37th International Conference on Machine Learning (ICML 2020).
 
@@ -25,7 +46,7 @@ src<br>      |-------born_again_dp<br>     |-------resources<br>
 
 #### src\born_again_dp:
 
-* This folder contains the C++ implementation of the optimal and heuristic BA-Tree algorithms (including greedy and beam extensions; see **README_GREEDY_BEAM.md** at the repo root).
+* This folder contains the C++ implementation of the optimal and heuristic BA-Tree algorithms (including greedy and beam-search extensions; see [README_GREEDY_BEAM.md](./README_GREEDY_BEAM.md)).
 * **Python batch experiments:** from the repo root, with a built `bornAgain` / `bornAgain.exe` in this folder, run `python src/run_experiments.py` (writes `src/born_again_dp/results/summary.csv`). Use `python src/run_cvd1_experiments.py` to refresh only the CVD-1 rows in that summary.
 * This folder also contains a bash script (runAllDatasets.sh) which can be executed to run the algorithm on all datasets, folds, for all objective functions, and considering a different number of trees as input. The results of this script are stored in the folder src\output. Due to the number of datasets and tests, this experiment requires some CPU time (approximately 24h).
 
